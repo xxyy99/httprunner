@@ -1,51 +1,44 @@
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
+```
+# Dependencies
+vendor/
+
+# Build artifacts
+pkg/
+*.o
+*.a
+*.so
 *.dylib
-*.apk
+*.dll
 
-# Test binary, built with `go test -c`
+# Go-specific
 *.test
+*.prof
+go.mod.lock
+
+# Logs
+*.log
+
+# Environment
 .env
+.env.local
+.env.*
 
-# Output of the go coverage tool, specifically when used with LiteIDE
-*.out
-
-# system or IDE generated files
-__debug_bin
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
 .DS_Store
-*.bak
-.commit.txt
+Thumbs.db
 
-# project output files
-site/
-output/
-logs
-*.log
-*.pcap
-.coverage
-reports
-results
-*.xml
+# Coverage
+coverage/
 htmlcov/
-screenshots/
+.coverage
 
-# built plugins
-debugtalk.bin
-debugtalk.so
-
-# python files
-.venv
-__pycache__
-*.pyc
-dist
-*.egg-info
-.python-version
-.pytest_cache
-
-# generated go module files in templates
-internal/scaffold/templates/plugin/go.mod
-internal/scaffold/templates/plugin/go.sum
+# Temporary
+*.tmp
+*.temp
+```

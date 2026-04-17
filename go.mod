@@ -1,8 +1,6 @@
 module github.com/httprunner/httprunner/v5
 
-go 1.23.0
-
-toolchain go1.23.7
+go 1.19
 
 require (
 	github.com/Masterminds/semver v1.5.0
