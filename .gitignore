@@ -1,44 +1,26 @@
 ```
 # Dependencies
-vendor/
+go.sum
 
 # Build artifacts
-pkg/
-*.o
-*.a
-*.so
-*.dylib
-*.dll
+bin/
+dist/
+build/
 
-# Go-specific
-*.test
-*.prof
-go.mod.lock
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temporary
-*.tmp
-*.temp
 ```
