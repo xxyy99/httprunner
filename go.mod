@@ -1,8 +1,6 @@
 module github.com/httprunner/httprunner/v5
 
-go 1.23.0
-
-toolchain go1.23.7
+go 1.19
 
 require (
 	github.com/Masterminds/semver v1.5.0
@@ -141,7 +139,7 @@ require (
 	go.uber.org/mock v0.4.0 // indirect
 	golang.org/x/arch v0.18.0 // indirect
 	golang.org/x/crypto v0.39.0 // indirect
-	golang.org/x/exp v0.0.0-20250620022241-b7579e27df2b // indirect
+	golang.org/x/exp v0.0.0-20231127185646-65229373498e // indirect
 	golang.org/x/mod v0.25.0 // indirect
 	golang.org/x/sync v0.15.0 // indirect
 	golang.org/x/sys v0.33.0 // indirect
